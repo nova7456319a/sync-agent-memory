@@ -2,7 +2,7 @@
 
 将已授权的 Agent 会话保存到 Obsidian。以原对话名归档，保留用户和 Agent 两侧可见原文。
 
-当前版本 `v0.1.0`。已有 Obsidian 仓库可直接使用。内置写入器直接保存 Markdown，日常同步时可以关闭 Obsidian。
+当前版本 `v0.1.1`。已有 Obsidian 仓库可直接使用。内置写入器直接保存 Markdown，日常同步时可以关闭 Obsidian。
 
 ## 兼容性
 
